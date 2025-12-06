@@ -1,0 +1,80 @@
+body {
+  font-family: "Playfair display";
+  background-image: url ("https://i.pinimg.com/736x/c1/a8/55/c1a855580c5a06b94b622db4b870b029.jpg");
+  background-color: #322D29;
+  color:white;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-top: 20px;
+  margin-bottom:-10px;
+  color: white;
+}
+
+#img-div {
+  margin: 30px auto;
+  text-align: center;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+  border: 3px solid white;
+}
+
+#img-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: grey;
+}
+
+#tribute-info {
+  margin-top: 40px;
+  background: #2D231B;
+  border: 2px solid #B59C89;
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(2px);
+  font-family: "Garamond";
+}
+
+#tribute-info h2 {
+  text-align: center;
+  color: #B59C89;
+  font-family: "Garamond";
+}
+
+a#tribute-link {
+  color: #B59C89;
+  font-weight: bold;
+  font-family: "Garamond";
+}
+
+a#tribute-link:hover {
+  text-decoration: underline;
+}
+
+/* Media Query (required) */
+@media (max-width: 600px) {
+  #title {
+    font-size: 2rem;
+  }
+
+  #tribute-info {
+    padding: 15px;
+  }
+}
